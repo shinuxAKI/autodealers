@@ -1,0 +1,97 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="contact.css">
+    
+    <style>
+        body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #0f0f0f;
+        color: #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .contact-box {
+        background: #1b1b1b;
+        padding: 30px;
+        border-radius: 12px;
+        width: 360px;
+        text-align: center;
+        box-shadow: 0 0 12px rgba(255,255,255,0.2);
+    }
+
+    .contact-box h2 {
+        margin-bottom: 15px;
+    }
+
+    input, textarea {
+        width: 100%;
+        padding: 10px;
+        border-radius: 6px;
+        border: none;
+        margin-top: 10px;
+        outline: none;
+    }
+
+    button {
+        width: 100%;
+        margin-top: 12px;
+        padding: 10px;
+        border: none;
+        border-radius: 6px;
+        background: gold;
+        cursor: pointer;
+        transition: .2s ease;
+    }
+
+    button:hover {
+        background: #e6c200;
+        transform: scale(1.05);
+    }
+
+    .back {
+        display: block;
+        margin-top: 12px;
+        color: #fff;
+        text-decoration: none;
+        font-size: 14px;
+    }
+
+    .back:hover {
+        text-decoration: underline;
+    }
+</style>
+</head>
+<body>
+
+
+<div class="contact-box">
+<h2>Contact Us</h2>
+
+
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<input type="tel" placeholder="Phone Number">
+<textarea rows="4" placeholder="Your Message..."></textarea>
+
+
+<button onclick="submitForm()">Send Message</button>
+
+
+<a href="index.html" class="back">← Back to Home</a>
+</div>
+
+
+<script>
+function submitForm() {
+alert("Thank you for contacting us! We will get back to you soon.");
+}
+</script>
+
+
+</body>

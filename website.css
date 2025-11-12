@@ -1,0 +1,328 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    background: rgba(0,0,0,0.5) url('newbg.jpg') center fixed;
+    background-blend-mode: darken;
+    background-size: cover;
+    background-position: center;
+}
+
+.main{
+    padding: 0 8%
+}
+
+nav{
+    padding: 24px 0;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    color:#000000
+}
+
+nav a {
+transition: all 0.3s ease;
+padding: 8px 14px;
+border-radius: 6px;
+}
+
+nav a:hover {
+background-color: #ffffff;
+color: #000;
+transform: scale(1.08) translateY(-2px);
+box-shadow: 0 4px 12px rgba(255,255,255,0.3);
+}
+
+button[type="submit"] {
+transition: background 0.3s ease, transform 0.2s;
+}
+
+button[type="submit"]:hover {
+background: #ffcc00;
+color: #000;
+transform: scale(1.05);
+}
+
+footer a {
+transition: color 0.3s ease, transform 0.3s;
+}
+
+footer a:hover {
+color: #ffcc00;
+transform: translateY(-3px);
+}
+
+.logo h3{
+    width: 150px;
+    font-size: 30px;
+    cursor: pointer;
+    color: rgb(195, 0, 0);
+}
+
+.nav-link{
+    display:flex;
+    flex: 1;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-link a{
+    margin-left: 36px;
+    text-decoration: none;
+    color: #ffff;
+    transition: 2s;
+}
+
+.nav-links a:hover{
+    padding:11px;
+    background-color: #ffffff;
+}
+
+.nav-links .btn{
+    background: yellow;
+    color:#000 ;
+    padding: 10px 28px;
+    border-radius: 5px;
+}
+
+.content{
+    margin-top: 150px;
+    margin-left: 150;
+    color:#fff;
+
+}
+
+.content h1{
+    font-size: 60px;
+}
+
+.search{
+    background: #fff;
+    width: fit-content;
+    margin: 20px 0;
+    padding: 20px 20px;
+    display: flex;
+    align-content: center;
+}
+
+.search input{
+    background: transparent;
+    width: 500px;
+    border: 0;
+    outline: none;
+}
+
+button{
+    padding: 10px 28px;
+    margin-left: 18%;
+    background-color: yellow;
+    cursor: pointer;
+}
+
+.form{
+    width: 400px;
+    height: 400px;
+    position: absolute;
+    top: 18%;
+    left: 65%;
+    background: rgb(114, 158, 112)
+}
+
+.form ::placeholder{
+    color: #fff;
+}
+
+.box input{
+    width: 75%;
+    margin: 10px;
+    margin-top: 18px;
+    margin-left: 21px;
+    padding: 13px 18px ;
+    background: transparent;
+    border-bottom: 1px solid rgb(0, 0, 0);
+}
+
+.link{
+    width: 75%;
+    text-align: center;
+    background-color: rgb(255, 234, 0);
+    margin-top: 10px;
+    margin-left: 23;
+    padding: 11px;
+    border-radius: 7px;
+}
+
+.link a{
+    text-decoration: none;
+    color: #000;
+}
+
+.link1{
+    text-align: center;
+    margin-top: 15px;
+}
+
+.link1 a{
+    text-decoration: none;
+    color:yellow;
+    font-size: 15px;
+}
+
+.link2{
+    width: 50%;
+    margin: 23%;
+    text-align: center;
+    margin-top: 40px;
+    background-color: rgb(255, 234, 0);
+    padding: 10px;
+    border-radius: 7px;
+}
+
+.link2 a{
+    text-decoration: none;
+}
+
+.search-results {
+    margin: 40px auto;
+    text-align: center;
+}
+
+.car-card {
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    width: 300px;
+    padding: 20px;
+    transition: transform 0.2s;
+}
+
+.car-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.car-card h2 {
+    margin-top: 15px;
+    font-size: 1.2rem;
+}
+
+.car-card a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #f00;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.explore-header {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #f4f4f4;
+}
+
+.explore-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.car-category {
+    padding: 30px 40px;
+}
+
+.car-category h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+}
+
+.car-row {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.car-card {
+    width: 250px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    background-color: #fff;
+    transition: transform 0.3s;
+}
+
+.car-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.car-card h3 {
+    margin: 15px 0 5px;
+}
+
+.car-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(9, 9, 9, 0.1);
+}
+
+body {
+    background-color: #ffff; 
+    color: white;              
+}
+
+.car-card {
+    background-color: #1e1e1e;  
+    color: white;
+    border: 1px solid #1111;
+}
+
+.explore-header {
+    background-color: #000000;
+    color: white;
+}
+
+.car-category {
+    background-color: #000000;
+    padding: 30px 40px;
+}
+
+.home-btn {
+    background-color: white;
+    color: white;
+}
+
+.home-btn:hover {
+    background-color: #f00;
+    color: white;
+}
+
+.return-home {
+    text-align: center;
+    margin: 50px 0;
+}
+
+.home-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #222;
+    color: #fff;
+    text-decoration: none;
+    font-size: 1rem;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+.home-btn:hover {
+    background-color: #f00;
+}
+

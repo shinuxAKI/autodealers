@@ -1,0 +1,97 @@
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> MY WEBSITE</title>
+    <link rel="stylesheet" href="website.css">
+    <body>
+        <div class="main">
+            <nav>
+                <div class="logo">
+                    <h3>auto dealers</h3>
+                </div>
+                <div class="nav-links">
+                    <a href="explore.html">Explore Cars</a>
+                    <div>
+                        <a href="services.html">our services</a>
+                        <a href="survey.html">rating</a>
+                    </div>
+                </div>
+            </nav>
+            <div class="content">
+                <h1>buy best <br> first hand cars</h1>
+                <div class="search">
+                    <input type="text" placeholder="Search any car">
+                </div>
+                <button type="submit">search</button>
+            </div>
+        </div>
+        <div class="form">
+            <div class="box">
+                <input type="email" name="email" placeholder="Username">
+                <input type="password" name="password" placeholder="Password">
+            </div>
+            <div class="link">
+                <a href="#">Log in</a>
+            </div>
+
+            <div class="link1">
+                <a href="#"> Forgotten Password?</a>
+            </div>
+
+            <div class="link2">
+                <a href="#">Create new account?</a>
+            </div>
+        </div>
+        <div class="search-results" id="search-results"></div>
+            <script>
+                const cars = [
+        {
+            name: "Toyota Camry",
+            description: "Reliable and efficient sedan with modern features.",
+            image: "toyotacamry.jpg"
+        },
+        {
+            name: "Honda CR-V",
+            description: "Spacious SUV perfect for family road trips.",
+            image: "HondaCRV.jpg"
+        },
+        {
+            name: "Chevrolet Corvette",
+            description: "High-performance sports car for speed lovers.",
+            image: "car2.jpg"
+        }
+    ]
+            document.querySelector("button[type='submit']").addEventListener("click", function () {
+        const query = document.querySelector("input[type='text']").value.toLowerCase();
+        const resultContainer = document.getElementById("search-results");
+        resultContainer.innerHTML = "";
+        const foundCar = cars.find(car => car.name.toLowerCase().includes(query));
+        if (foundCar) {
+            resultContainer.innerHTML = `
+                <div class="car-card">
+                    <img src="${foundCar.image}" alt="${foundCar.name}">
+                    <h2>${foundCar.name}</h2>
+                    <p>${foundCar.description}</p>
+                    <a href="#">Buy Now</a>
+                </div>
+            `;
+        } else {
+            resultContainer.innerHTML = `<p>No car found. Try another model.</p>`;
+        }
+             });
+            </script>
+            
+            <footer style="background:#222;color:#fff;padding:20px;text-align:center;margin-top:40px;">
+        <div>
+            <h3>Auto Dealers</h3>
+            <p>Quality Cars | Trusted Service | Best Deals</p>
+        </div>
+        <div style="margin:10px 0;">
+            <a href="https://instagram.com" target="_blank" style="color:#fff;margin:0 10px;text-decoration:none;">Instagram</a>
+            <a href="contact.html" style="color:#fff;margin:0 10px;text-decoration:none;">Contact Us</a>
+            <a href="services.html" style="color:#fff;margin:0 10px;text-decoration:none;">Our Services</a>
+        </div>
+            <p style="font-size:14px;margin-top:10px;">&copy; 2025 Auto Dealers. All rights reserved.</p>
+            </footer>
+    </body>
+</head>
